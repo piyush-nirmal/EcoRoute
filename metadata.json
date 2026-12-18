@@ -1,0 +1,8 @@
+{
+  "name": "EcoRoute Mumbai",
+  "description": "Multi-business shared delivery optimisation and sustainable logistics platform for neighbourhood commerce in Thane, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
